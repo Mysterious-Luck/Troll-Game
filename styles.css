@@ -1,0 +1,48 @@
+/* Javascript Battle Game Project */
+
+body {
+	background-image: url("forest.jpg");
+	background-size: cover;
+	background-repeat: no-repeat;
+	background-color: rgb(12, 12, 12);
+	text-align: center;	
+}
+
+h1 {
+	font-family: "Eater", serif;
+	font-size: 4em;
+	color: palegoldenrod;
+	text-shadow: black 3px 5px 1px, darkorange 2px 4px 1px;
+	margin-top: 7%;
+}
+
+div {
+	background-color: orangered;
+	width: 30%;
+	margin-left: auto;
+	margin-right: auto;	
+	font-family: "Orbitron", system-ui;
+	font-size: 1.7em;
+	cursor: pointer;
+	border-radius: 6px;
+	transition: all 1s;
+}
+
+div:hover {
+	background-color: black;
+	color: orangered;
+}
+
+h2#victory {
+	font-family: "Irish Grover", system-ui;
+  font-size: 3em;
+  color: palegreen;
+  text-shadow: black 3px 3px 1px, white 2px 2px 10px;
+}
+
+h2#defeat {
+	font-family: "Piedra", serif;
+  font-size: 3em;
+  color: palevioletred;
+  text-shadow: black 3px 3px 1px, white 2px 2px 10px;
+}
